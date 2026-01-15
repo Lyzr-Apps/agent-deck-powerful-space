@@ -500,7 +500,7 @@ export default function Home() {
               </Card>
             )}
 
-            {result && (
+            {result && result.sales_package && result.sales_package.sales_content && (
               <div className="space-y-6">
                 {/* Action Bar */}
                 <Card className="bg-white shadow-lg border-0">
