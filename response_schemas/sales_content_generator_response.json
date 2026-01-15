@@ -1,0 +1,395 @@
+{
+  "agent_name": "Sales Content Generator",
+  "agent_id": "696882f055d255804bb17788",
+  "agent_purpose": "custom",
+  "description": "Returns customized sales deck content with sections, value narratives, demo flows, and talk tracks",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "deck_sections": [
+        {
+          "section_title": "string",
+          "section_type": "string",
+          "content": "string",
+          "talking_points": [
+            "string"
+          ],
+          "visual_suggestions": [
+            "string"
+          ]
+        }
+      ],
+      "value_narrative": {
+        "executive_summary": "string",
+        "key_benefits": [
+          "string"
+        ],
+        "roi_highlights": [
+          "string"
+        ],
+        "competitive_advantages": [
+          "string"
+        ]
+      },
+      "demo_flow": {
+        "demo_steps": [
+          {
+            "step": "string",
+            "description": "string",
+            "duration_minutes": "number"
+          }
+        ],
+        "key_moments": [
+          "string"
+        ],
+        "success_metrics": [
+          "string"
+        ]
+      },
+      "talk_tracks": {
+        "opening": "string",
+        "problem_statement": "string",
+        "solution_intro": "string",
+        "closing": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "deck_sections": [
+        {
+          "section_title": "Welcome & Introduction to Acme Financial Corp.",
+          "section_type": "intro",
+          "content": "Begin by highlighting Acme Financial Corp.\u2019s commitment to innovation and exceptional customer service, while recognizing the challenges faced with outdated systems.",
+          "talking_points": [
+            "Acme Financial is at the forefront of financial services, trusted by thousands.",
+            "Your mission for modern, efficient, and client-centric processes is our shared vision."
+          ],
+          "visual_suggestions": [
+            "Acme Financial Corp. logo and branding.",
+            "Timeline of company growth highlighting achievements."
+          ]
+        },
+        {
+          "section_title": "Current Challenges: Legacy Loan Processing and Service Bottlenecks",
+          "section_type": "problem",
+          "content": "Discuss operational pain points caused by legacy loan systems and overwhelmed customer support, leading to slow approvals and dissatisfied clients.",
+          "talking_points": [
+            "Lengthy loan approvals due to manual, outdated systems.",
+            "Customer service struggles to scale, leading to longer resolution times and client frustration.",
+            "Need for agile technology to meet increasing customer expectations."
+          ],
+          "visual_suggestions": [
+            "Diagram: Legacy workflow with bottlenecks highlighted.",
+            "Infographics: Average loan processing time vs. industry benchmarks."
+          ]
+        },
+        {
+          "section_title": "Solution Overview: Intelligent Agent Automation",
+          "section_type": "solution",
+          "content": "Introduce the Loan Processing Agent and Customer Support Agent as AI-powered solutions designed to streamline complex loan workflows and deliver on-demand, responsive support.",
+          "talking_points": [
+            "Automate loan application review, approval, and compliance steps.",
+            "AI-powered customer support resolves queries instantly and routes complex issues.",
+            "Seamless integration into your existing system with minimal disruption."
+          ],
+          "visual_suggestions": [
+            "Agent workflow diagrams: Before-and-after automation.",
+            "Icons representing automation, speed, and CX improvement."
+          ]
+        },
+        {
+          "section_title": "How It Works: Agent-Driven Workflow Modernization",
+          "section_type": "workflow",
+          "content": "Visual roadmap showing how agents automate repetitive tasks, optimize decision-making, and free staff to focus on complex cases.",
+          "talking_points": [
+            "The Loan Processing Agent validates documents, checks eligibility, and automates approvals.",
+            "Customer Support Agent answers FAQs, verifies account information, and escalates only when necessary.",
+            "Continuous learning ensures agents improve over time."
+          ],
+          "visual_suggestions": [
+            "Step-by-step diagram: Loan application handled by agent.",
+            "Flowchart: Customer inquiry to agent resolution."
+          ]
+        },
+        {
+          "section_title": "Business Value: Transforming Experience and Productivity",
+          "section_type": "value",
+          "content": "Demonstrate measurable impact on operational efficiency, customer satisfaction, and competitive positioning.",
+          "talking_points": [
+            "Reduce loan processing times by up to 60%.",
+            "Cut average customer service wait times in half.",
+            "Boost NPS scores and meet modern customer expectations."
+          ],
+          "visual_suggestions": [
+            "Bar graph: Processing times before and after agent deployment.",
+            "Testimonial quotes from improved customer experiences."
+          ]
+        },
+        {
+          "section_title": "Live Demo: Intelligent Loan Processing & Support in Action",
+          "section_type": "demo",
+          "content": "Walk through real scenarios: submitting a loan application with the Loan Processing Agent and resolving a customer query with the Customer Support Agent.",
+          "talking_points": [
+            "See immediate document validation and risk assessment.",
+            "Watch a customer inquiry resolved in seconds, showcasing seamless handoff if escalation is needed."
+          ],
+          "visual_suggestions": [
+            "Screenshot or recording of agent interface in action.",
+            "Side-by-side: Traditional vs. agent-powered process."
+          ]
+        },
+        {
+          "section_title": "Next Steps & Partnership Opportunity",
+          "section_type": "closing",
+          "content": "Summarize the opportunity to drive transformation together and outline recommended next steps.",
+          "talking_points": [
+            "Ready to modernize your loan and service operations?",
+            "Pilot program options and how to get started."
+          ],
+          "visual_suggestions": [
+            "Call-to-action slide with contact information.",
+            "Checklist of action items for pilot kickoff."
+          ]
+        }
+      ],
+      "value_narrative": {
+        "executive_summary": "By deploying the Loan Processing Agent and Customer Support Agent, Acme Financial Corp. can eliminate legacy system barriers, accelerate response times, and deliver a superior customer experience \u2013 all while improving operational efficiency and unlocking new growth opportunities.",
+        "key_benefits": [
+          "Accelerated loan approvals and disbursements.",
+          "Consistent, 24/7 customer support with faster issue resolution.",
+          "Reduced manual effort and human error.",
+          "Scalable solution to meet evolving business and regulatory demands."
+        ],
+        "roi_highlights": [
+          "Decrease in average loan processing costs by 40%.",
+          "Up to 70% fewer support tickets requiring manual intervention.",
+          "Improved customer retention and higher cross-sell/up-sell conversions."
+        ],
+        "competitive_advantages": [
+          "Rapid deployment and seamless integration with legacy systems.",
+          "Continuous agent training for adaptability and compliance.",
+          "Differentiated customer experience driving higher NPS and brand loyalty."
+        ]
+      },
+      "demo_flow": {
+        "demo_steps": [
+          {
+            "step": "Loan Application Submission (Loan Processing Agent)",
+            "description": "Show a customer submitting a loan online. The agent validates, performs credit checks, and submits for approval in real time.",
+            "duration_minutes": 3
+          },
+          {
+            "step": "Automated Approval and Notification",
+            "description": "Agent issues an instant, compliant approval or flags exceptions for human review. Customer receives status update immediately.",
+            "duration_minutes": 2
+          },
+          {
+            "step": "Customer Inquiry (Customer Support Agent)",
+            "description": "Demonstrate handling a loan status request via chat or phone, with agent providing instant, accurate information.",
+            "duration_minutes": 2
+          },
+          {
+            "step": "Seamless Escalation",
+            "description": "Show agent recognizing a complex issue and routing it with full context to a human agent, reducing back-and-forth.",
+            "duration_minutes": 2
+          }
+        ],
+        "key_moments": [
+          "Document validation and risk scoring performed in seconds.",
+          "Instant resolution of customer questions.",
+          "Smooth escalation handoff ensures continuity and swift issue resolution."
+        ],
+        "success_metrics": [
+          "Loan processing SLA improvement.",
+          "Average handle time reduction for support inquiries.",
+          "Higher customer satisfaction (CSAT) scores post-implementation."
+        ]
+      },
+      "talk_tracks": {
+        "opening": "Thank you for joining today. At Acme Financial Corp., your dedication to superior service is clear. Today, we\u2019ll show how intelligent agents can eliminate bottlenecks and elevate both your staff and customer experience.",
+        "problem_statement": "You face slow loan approvals due to outdated processing systems, and your support team is stretched thin, hampering both efficiency and customer satisfaction.",
+        "solution_intro": "With the Loan Processing Agent and Customer Support Agent, we bring modern automation to your most critical workflows \u2013 reducing manual effort, accelerating turnaround, and delighting both customers and staff.",
+        "closing": "Let\u2019s work together to transition Acme Financial to the next level of efficiency and customer service. We\u2019re excited to explore a pilot and deliver these results to your business."
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Content Generator",
+      "timestamp": "2024-06-27T13:14:22Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T06:06:53.328293",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "deck_sections": [
+        {
+          "section_title": "Welcome & Introduction to Acme Financial Corp.",
+          "section_type": "intro",
+          "content": "Begin by highlighting Acme Financial Corp.\u2019s commitment to innovation and exceptional customer service, while recognizing the challenges faced with outdated systems.",
+          "talking_points": [
+            "Acme Financial is at the forefront of financial services, trusted by thousands.",
+            "Your mission for modern, efficient, and client-centric processes is our shared vision."
+          ],
+          "visual_suggestions": [
+            "Acme Financial Corp. logo and branding.",
+            "Timeline of company growth highlighting achievements."
+          ]
+        },
+        {
+          "section_title": "Current Challenges: Legacy Loan Processing and Service Bottlenecks",
+          "section_type": "problem",
+          "content": "Discuss operational pain points caused by legacy loan systems and overwhelmed customer support, leading to slow approvals and dissatisfied clients.",
+          "talking_points": [
+            "Lengthy loan approvals due to manual, outdated systems.",
+            "Customer service struggles to scale, leading to longer resolution times and client frustration.",
+            "Need for agile technology to meet increasing customer expectations."
+          ],
+          "visual_suggestions": [
+            "Diagram: Legacy workflow with bottlenecks highlighted.",
+            "Infographics: Average loan processing time vs. industry benchmarks."
+          ]
+        },
+        {
+          "section_title": "Solution Overview: Intelligent Agent Automation",
+          "section_type": "solution",
+          "content": "Introduce the Loan Processing Agent and Customer Support Agent as AI-powered solutions designed to streamline complex loan workflows and deliver on-demand, responsive support.",
+          "talking_points": [
+            "Automate loan application review, approval, and compliance steps.",
+            "AI-powered customer support resolves queries instantly and routes complex issues.",
+            "Seamless integration into your existing system with minimal disruption."
+          ],
+          "visual_suggestions": [
+            "Agent workflow diagrams: Before-and-after automation.",
+            "Icons representing automation, speed, and CX improvement."
+          ]
+        },
+        {
+          "section_title": "How It Works: Agent-Driven Workflow Modernization",
+          "section_type": "workflow",
+          "content": "Visual roadmap showing how agents automate repetitive tasks, optimize decision-making, and free staff to focus on complex cases.",
+          "talking_points": [
+            "The Loan Processing Agent validates documents, checks eligibility, and automates approvals.",
+            "Customer Support Agent answers FAQs, verifies account information, and escalates only when necessary.",
+            "Continuous learning ensures agents improve over time."
+          ],
+          "visual_suggestions": [
+            "Step-by-step diagram: Loan application handled by agent.",
+            "Flowchart: Customer inquiry to agent resolution."
+          ]
+        },
+        {
+          "section_title": "Business Value: Transforming Experience and Productivity",
+          "section_type": "value",
+          "content": "Demonstrate measurable impact on operational efficiency, customer satisfaction, and competitive positioning.",
+          "talking_points": [
+            "Reduce loan processing times by up to 60%.",
+            "Cut average customer service wait times in half.",
+            "Boost NPS scores and meet modern customer expectations."
+          ],
+          "visual_suggestions": [
+            "Bar graph: Processing times before and after agent deployment.",
+            "Testimonial quotes from improved customer experiences."
+          ]
+        },
+        {
+          "section_title": "Live Demo: Intelligent Loan Processing & Support in Action",
+          "section_type": "demo",
+          "content": "Walk through real scenarios: submitting a loan application with the Loan Processing Agent and resolving a customer query with the Customer Support Agent.",
+          "talking_points": [
+            "See immediate document validation and risk assessment.",
+            "Watch a customer inquiry resolved in seconds, showcasing seamless handoff if escalation is needed."
+          ],
+          "visual_suggestions": [
+            "Screenshot or recording of agent interface in action.",
+            "Side-by-side: Traditional vs. agent-powered process."
+          ]
+        },
+        {
+          "section_title": "Next Steps & Partnership Opportunity",
+          "section_type": "closing",
+          "content": "Summarize the opportunity to drive transformation together and outline recommended next steps.",
+          "talking_points": [
+            "Ready to modernize your loan and service operations?",
+            "Pilot program options and how to get started."
+          ],
+          "visual_suggestions": [
+            "Call-to-action slide with contact information.",
+            "Checklist of action items for pilot kickoff."
+          ]
+        }
+      ],
+      "value_narrative": {
+        "executive_summary": "By deploying the Loan Processing Agent and Customer Support Agent, Acme Financial Corp. can eliminate legacy system barriers, accelerate response times, and deliver a superior customer experience \u2013 all while improving operational efficiency and unlocking new growth opportunities.",
+        "key_benefits": [
+          "Accelerated loan approvals and disbursements.",
+          "Consistent, 24/7 customer support with faster issue resolution.",
+          "Reduced manual effort and human error.",
+          "Scalable solution to meet evolving business and regulatory demands."
+        ],
+        "roi_highlights": [
+          "Decrease in average loan processing costs by 40%.",
+          "Up to 70% fewer support tickets requiring manual intervention.",
+          "Improved customer retention and higher cross-sell/up-sell conversions."
+        ],
+        "competitive_advantages": [
+          "Rapid deployment and seamless integration with legacy systems.",
+          "Continuous agent training for adaptability and compliance.",
+          "Differentiated customer experience driving higher NPS and brand loyalty."
+        ]
+      },
+      "demo_flow": {
+        "demo_steps": [
+          {
+            "step": "Loan Application Submission (Loan Processing Agent)",
+            "description": "Show a customer submitting a loan online. The agent validates, performs credit checks, and submits for approval in real time.",
+            "duration_minutes": 3
+          },
+          {
+            "step": "Automated Approval and Notification",
+            "description": "Agent issues an instant, compliant approval or flags exceptions for human review. Customer receives status update immediately.",
+            "duration_minutes": 2
+          },
+          {
+            "step": "Customer Inquiry (Customer Support Agent)",
+            "description": "Demonstrate handling a loan status request via chat or phone, with agent providing instant, accurate information.",
+            "duration_minutes": 2
+          },
+          {
+            "step": "Seamless Escalation",
+            "description": "Show agent recognizing a complex issue and routing it with full context to a human agent, reducing back-and-forth.",
+            "duration_minutes": 2
+          }
+        ],
+        "key_moments": [
+          "Document validation and risk scoring performed in seconds.",
+          "Instant resolution of customer questions.",
+          "Smooth escalation handoff ensures continuity and swift issue resolution."
+        ],
+        "success_metrics": [
+          "Loan processing SLA improvement.",
+          "Average handle time reduction for support inquiries.",
+          "Higher customer satisfaction (CSAT) scores post-implementation."
+        ]
+      },
+      "talk_tracks": {
+        "opening": "Thank you for joining today. At Acme Financial Corp., your dedication to superior service is clear. Today, we\u2019ll show how intelligent agents can eliminate bottlenecks and elevate both your staff and customer experience.",
+        "problem_statement": "You face slow loan approvals due to outdated processing systems, and your support team is stretched thin, hampering both efficiency and customer satisfaction.",
+        "solution_intro": "With the Loan Processing Agent and Customer Support Agent, we bring modern automation to your most critical workflows \u2013 reducing manual effort, accelerating turnaround, and delighting both customers and staff.",
+        "closing": "Let\u2019s work together to transition Acme Financial to the next level of efficiency and customer service. We\u2019re excited to explore a pilot and deliver these results to your business."
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Content Generator",
+      "timestamp": "2024-06-27T13:14:22Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,128 @@
+{
+  "agent_name": "Lyzr Agent Matcher",
+  "agent_id": "696882d5f038ff7259fe3417",
+  "test_message": "Match these pain points to relevant Lyzr AI agents: 1) Manual loan processing workflows, 2) Customer support ticket overload, 3) Compliance documentation management, 4) Risk assessment automation needs",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-15T06:06:16.643240",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "matched_agents": [
+        {
+          "agent_name": "Loan Processing Automation Agent",
+          "agent_type": "Process Automation AI",
+          "capabilities": [
+            "Automates end-to-end loan application processing",
+            "Extracts and validates customer information from submitted documents",
+            "Integrates with core banking systems for application status updates",
+            "Performs eligibility checks and workflow triggers"
+          ],
+          "workflows": [
+            "Document collection and data extraction",
+            "Identity verification and credit history check",
+            "Automated eligibility decisioning",
+            "Task assignment and escalation"
+          ],
+          "pain_points_addressed": [
+            "Manual loan processing workflows"
+          ],
+          "expected_outcomes": [
+            "Reduced processing time for loan applications",
+            "Minimized human errors",
+            "Increased throughput and compliance"
+          ],
+          "implementation_complexity": "medium",
+          "roi_potential": "high"
+        },
+        {
+          "agent_name": "AI Customer Support Agent",
+          "agent_type": "Conversational AI",
+          "capabilities": [
+            "Handles customer support inquiries across channels (email, chat, voice)",
+            "Automates ticket triage and category assignment",
+            "Provides instant responses for common queries",
+            "Escalates complex cases to human agents"
+          ],
+          "workflows": [
+            "Omnichannel ticket ingestion and categorization",
+            "FAQ resolution using intelligent knowledge base retrieval",
+            "Escalation protocol for unresolved or high-priority issues"
+          ],
+          "pain_points_addressed": [
+            "Customer support ticket overload"
+          ],
+          "expected_outcomes": [
+            "Faster customer query resolution",
+            "Improved support team productivity",
+            "Decreased ticket backlog"
+          ],
+          "implementation_complexity": "low",
+          "roi_potential": "high"
+        },
+        {
+          "agent_name": "Compliance Documentation Manager",
+          "agent_type": "Document Intelligence AI",
+          "capabilities": [
+            "Classifies, summarizes, and indexes compliance documents",
+            "Flagging for missing, incomplete, or outdated compliance items",
+            "Automated reminders and audit preparation workflows"
+          ],
+          "workflows": [
+            "Bulk ingestion and analysis of regulatory documents",
+            "Compliance status dashboard updates",
+            "Reporting and exception management workflows"
+          ],
+          "pain_points_addressed": [
+            "Compliance documentation management"
+          ],
+          "expected_outcomes": [
+            "Improved documentation accuracy and tracking",
+            "Reduced audit preparation effort",
+            "Better compliance posture"
+          ],
+          "implementation_complexity": "medium",
+          "roi_potential": "high"
+        },
+        {
+          "agent_name": "Risk Assessment Automation Agent",
+          "agent_type": "Predictive Analytics AI",
+          "capabilities": [
+            "Automated evaluation of customer risk profiles",
+            "Real-time data analysis and pattern recognition",
+            "Scalable risk scoring based on configurable models"
+          ],
+          "workflows": [
+            "Data aggregation from internal/external sources",
+            "Risk factor calculation and scoring",
+            "Automated risk reporting and alerting"
+          ],
+          "pain_points_addressed": [
+            "Risk assessment automation needs"
+          ],
+          "expected_outcomes": [
+            "Proactive risk identification",
+            "Faster and more consistent risk decisioning",
+            "Increased compliance with risk frameworks"
+          ],
+          "implementation_complexity": "medium",
+          "roi_potential": "high"
+        }
+      ],
+      "recommended_solution_architecture": "A modular deployment of Lyzr AI agents integrated with existing banking/insurance systems via APIs; central orchestration layer to synchronize automation across loan processing, compliance, customer support, and risk scoring workflows.",
+      "integration_requirements": [
+        "Secure API access to core systems (banking, CRM, compliance platforms)",
+        "Data pipeline setup for document and ticket ingestion",
+        "Authentication and authorization controls",
+        "User interface enhancements for agent-driven decisions and alerts"
+      ],
+      "total_agents_recommended": 4
+    },
+    "metadata": {
+      "agent_name": "Lyzr Agent Matcher",
+      "timestamp": "2024-06-13T08:42:15Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"matched_agents\": [\n      {\n        \"agent_name\": \"Loan Processing Automation Agent\",\n        \"agent_type\": \"Process Automation AI\",\n        \"capabilities\": [\n          \"Automates end-to-end loan application processing\",\n          \"Extracts and validates customer information from submitted documents\",\n          \"Integrates with core banking systems for application status updates\",\n          \"Performs eligibility checks and workflow triggers\"\n        ],\n        \"workflows\": [\n          \"Document collection and data extraction\",\n          \"Identity verification and credit history check\",\n          \"Automated eligibility decisioning\",\n          \"Task assignment and escalation\"\n        ],\n        \"pain_points_addressed\": [\n          \"Manual loan processing workflows\"\n        ],\n        \"expected_outcomes\": [\n          \"Reduced processing time for loan applications\",\n          \"Minimized human errors\",\n          \"Increased throughput and compliance\"\n        ],\n        \"implementation_complexity\": \"medium\",\n        \"roi_potential\": \"high\"\n      },\n      {\n        \"agent_name\": \"AI Customer Support Agent\",\n        \"agent_type\": \"Conversational AI\",\n        \"capabilities\": [\n          \"Handles customer support inquiries across channels (email, chat, voice)\",\n          \"Automates ticket triage and category assignment\",\n          \"Provides instant responses for common queries\",\n          \"Escalates complex cases to human agents\"\n        ],\n        \"workflows\": [\n          \"Omnichannel ticket ingestion and categorization\",\n          \"FAQ resolution using intelligent knowledge base retrieval\",\n          \"Escalation protocol for unresolved or high-priority issues\"\n        ],\n        \"pain_points_addressed\": [\n          \"Customer support ticket overload\"\n        ],\n        \"expected_outcomes\": [\n          \"Faster customer query resolution\",\n          \"Improved support team productivity\",\n          \"Decreased ticket backlog\"\n        ],\n        \"implementation_complexity\": \"low\",\n        \"roi_potential\": \"high\"\n      },\n      {\n        \"agent_name\": \"Compliance Documentation Manager\",\n        \"agent_type\": \"Document Intelligence AI\",\n        \"capabilities\": [\n          \"Classifies, summarizes, and indexes compliance documents\",\n          \"Flagging for missing, incomplete, or outdated compliance items\",\n          \"Automated reminders and audit preparation workflows\"\n        ],\n        \"workflows\": [\n          \"Bulk ingestion and analysis of regulatory documents\",\n          \"Compliance status dashboard updates\",\n          \"Reporting and exception management workflows\"\n        ],\n        \"pain_points_addressed\": [\n          \"Compliance documentation management\"\n        ],\n        \"expected_outcomes\": [\n          \"Improved documentation accuracy and tracking\",\n          \"Reduced audit preparation effort\",\n          \"Better compliance posture\"\n        ],\n        \"implementation_complexity\": \"medium\",\n        \"roi_potential\": \"high\"\n      },\n      {\n        \"agent_name\": \"Risk Assessment Automation Agent\",\n        \"agent_type\": \"Predictive Analytics AI\",\n        \"capabilities\": [\n          \"Automated evaluation of customer risk profiles\",\n          \"Real-time data analysis and pattern recognition\",\n          \"Scalable risk scoring based on configurable models\"\n        ],\n        \"workflows\": [\n          \"Data aggregation from internal/external sources\",\n          \"Risk factor calculation and scoring\",\n          \"Automated risk reporting and alerting\"\n        ],\n        \"pain_points_addressed\": [\n          \"Risk assessment automation needs\"\n        ],\n        \"expected_outcomes\": [\n          \"Proactive risk identification\",\n          \"Faster and more consistent risk decisioning\",\n          \"Increased compliance with risk frameworks\"\n        ],\n        \"implementation_complexity\": \"medium\",\n        \"roi_potential\": \"high\"\n      }\n    ],\n    \"recommended_solution_architecture\": \"A modular deployment of Lyzr AI agents integrated with existing banking/insurance systems via APIs; central orchestration layer to synchronize automation across loan processing, compliance, customer support, and risk scoring workflows.\",\n    \"integration_requirements\": [\n      \"Secure API access to core systems (banking, CRM, compliance platforms)\",\n      \"Data pipeline setup for document and ticket ingestion\",\n      \"Authentication and authorization controls\",\n      \"User interface enhancements for agent-driven decisions and alerts\"\n    ],\n    \"total_agents_recommended\": 4\n  },\n  \"metadata\": {\n    \"agent_name\": \"Lyzr Agent Matcher\",\n    \"timestamp\": \"2024-06-13T08:42:15Z\"\n  }\n}"
+}

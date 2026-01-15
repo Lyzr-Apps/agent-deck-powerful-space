@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input - Company Name & Requirements",
+      "nodeCategory": "input",
+      "position": {"x": 100, "y": 300}
+    },
+    {
+      "id": "sales_orchestrator",
+      "type": "Agent",
+      "label": "Sales Package Orchestrator",
+      "nodeCategory": "agent",
+      "position": {"x": 400, "y": 300},
+      "data": {
+        "agent_id": "6968834f55d255804bb17793",
+        "agent_type": "manager",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "has_tools": true,
+        "tools": ["gmail"],
+        "managed_agents_count": 4
+      }
+    },
+    {
+      "id": "customer_intelligence",
+      "type": "Agent",
+      "label": "Customer Intelligence Agent",
+      "nodeCategory": "agent",
+      "position": {"x": 750, "y": 100},
+      "data": {
+        "agent_id": "6968829e55d255804bb1777a",
+        "agent_type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro"
+      }
+    },
+    {
+      "id": "pain_point_analyzer",
+      "type": "Agent",
+      "label": "Pain Point Analyzer Agent",
+      "nodeCategory": "agent",
+      "position": {"x": 750, "y": 250},
+      "data": {
+        "agent_id": "696882b355d255804bb1777e",
+        "agent_type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1"
+      }
+    },
+    {
+      "id": "lyzr_agent_matcher",
+      "type": "Agent",
+      "label": "Lyzr Agent Matcher",
+      "nodeCategory": "agent",
+      "position": {"x": 750, "y": 400},
+      "data": {
+        "agent_id": "696882d5f038ff7259fe3417",
+        "agent_type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "has_knowledge_base": true,
+        "rag_id": "696882c3f0744176a3bf04ae"
+      }
+    },
+    {
+      "id": "sales_content_generator",
+      "type": "Agent",
+      "label": "Sales Content Generator",
+      "nodeCategory": "agent",
+      "position": {"x": 750, "y": 550},
+      "data": {
+        "agent_id": "696882f055d255804bb17788",
+        "agent_type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1"
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Sales Package Output",
+      "nodeCategory": "end",
+      "position": {"x": 1100, "y": 300}
+    }
+  ],
+  "edges": [
+    {"source": "input_node", "target": "sales_orchestrator"},
+    {"source": "sales_orchestrator", "target": "customer_intelligence"},
+    {"source": "sales_orchestrator", "target": "pain_point_analyzer"},
+    {"source": "sales_orchestrator", "target": "lyzr_agent_matcher"},
+    {"source": "sales_orchestrator", "target": "sales_content_generator"},
+    {"source": "customer_intelligence", "target": "output_node"},
+    {"source": "pain_point_analyzer", "target": "output_node"},
+    {"source": "lyzr_agent_matcher", "target": "output_node"},
+    {"source": "sales_content_generator", "target": "output_node"}
+  ]
+}

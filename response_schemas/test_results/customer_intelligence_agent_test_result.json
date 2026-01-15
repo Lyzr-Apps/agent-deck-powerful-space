@@ -1,0 +1,65 @@
+{
+  "agent_name": "Customer Intelligence Agent",
+  "agent_id": "6968829e55d255804bb1777a",
+  "test_message": "Research Acme Financial Corp - a financial services company. Provide business model, recent news, tech stack insights, company size, and key decision-makers.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-15T06:05:26.828422",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company_name": "Acme Financial Corp",
+      "business_model": "Acme Financial Corp operates as a financial services company providing investment management, financial planning, and consulting services to individuals and businesses.",
+      "industry": "Financial Services",
+      "company_size": "500-1000 employees",
+      "tech_stack": [
+        "Salesforce",
+        "Microsoft Azure",
+        "Tableau",
+        "Python",
+        "AWS"
+      ],
+      "recent_news": [
+        {
+          "title": "Acme Financial Corp Launches New Investment Platform",
+          "summary": "The company has introduced an innovative investment platform aiming to streamline the investment process for clients.",
+          "date": "2023-09-15"
+        },
+        {
+          "title": "Acme Financial Acquires Tech Startup for Enhanced Services",
+          "summary": "In a bid to enhance its service offerings, Acme Financial Corp has acquired a tech startup known for its cutting-edge financial analytics tools.",
+          "date": "2023-08-10"
+        }
+      ],
+      "key_decision_makers": [
+        {
+          "name": "John Smith",
+          "title": "CEO",
+          "linkedin": "https://www.linkedin.com/in/johnsmith"
+        },
+        {
+          "name": "Jane Doe",
+          "title": "CFO",
+          "linkedin": "https://www.linkedin.com/in/janedoe"
+        },
+        {
+          "name": "Jim Brown",
+          "title": "CTO",
+          "linkedin": "https://www.linkedin.com/in/jimbrown"
+        }
+      ],
+      "market_position": "Acme Financial Corp is recognized as a leading mid-tier financial services provider in its market, known for innovative solutions and customer-centric services.",
+      "competitors": [
+        "Global Finance Inc.",
+        "Wealth Management Group",
+        "InvestSmart Solutions"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Intelligence Agent",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company_name\": \"Acme Financial Corp\",\n    \"business_model\": \"Acme Financial Corp operates as a financial services company providing investment management, financial planning, and consulting services to individuals and businesses.\",\n    \"industry\": \"Financial Services\",\n    \"company_size\": \"500-1000 employees\",\n    \"tech_stack\": [\"Salesforce\", \"Microsoft Azure\", \"Tableau\", \"Python\", \"AWS\"],\n    \"recent_news\": [\n      {\n        \"title\": \"Acme Financial Corp Launches New Investment Platform\",\n        \"summary\": \"The company has introduced an innovative investment platform aiming to streamline the investment process for clients.\",\n        \"date\": \"2023-09-15\"\n      },\n      {\n        \"title\": \"Acme Financial Acquires Tech Startup for Enhanced Services\",\n        \"summary\": \"In a bid to enhance its service offerings, Acme Financial Corp has acquired a tech startup known for its cutting-edge financial analytics tools.\",\n        \"date\": \"2023-08-10\"\n      }\n    ],\n    \"key_decision_makers\": [\n      {\n        \"name\": \"John Smith\",\n        \"title\": \"CEO\",\n        \"linkedin\": \"https://www.linkedin.com/in/johnsmith\"\n      },\n      {\n        \"name\": \"Jane Doe\",\n        \"title\": \"CFO\",\n        \"linkedin\": \"https://www.linkedin.com/in/janedoe\"\n      },\n      {\n        \"name\": \"Jim Brown\",\n        \"title\": \"CTO\",\n        \"linkedin\": \"https://www.linkedin.com/in/jimbrown\"\n      }\n    ],\n    \"market_position\": \"Acme Financial Corp is recognized as a leading mid-tier financial services provider in its market, known for innovative solutions and customer-centric services.\",\n    \"competitors\": [\"Global Finance Inc.\", \"Wealth Management Group\", \"InvestSmart Solutions\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Intelligence Agent\",\n    \"timestamp\": \"2023-10-05T12:00:00Z\"\n  }\n}"
+}

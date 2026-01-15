@@ -1,0 +1,76 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "manager": {
+      "name": "Sales Package Orchestrator",
+      "agent_id": "6968834f55d255804bb17793",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "has_tools": true,
+      "tools": ["gmail"],
+      "managed_agents": [
+        "6968829e55d255804bb1777a",
+        "696882b355d255804bb1777e",
+        "696882d5f038ff7259fe3417",
+        "696882f055d255804bb17788"
+      ]
+    },
+    "sub_agents": [
+      {
+        "name": "Customer Intelligence Agent",
+        "agent_id": "6968829e55d255804bb1777a",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "name": "Pain Point Analyzer Agent",
+        "agent_id": "696882b355d255804bb1777e",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1"
+      },
+      {
+        "name": "Lyzr Agent Matcher",
+        "agent_id": "696882d5f038ff7259fe3417",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "has_knowledge_base": true,
+        "knowledge_base": {
+          "rag_id": "696882c3f0744176a3bf04ae",
+          "rag_name": "lyzraiagentsdocumentationru1x",
+          "source": "https://www.lyzr.ai"
+        }
+      },
+      {
+        "name": "Sales Content Generator",
+        "agent_id": "696882f055d255804bb17788",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1"
+      }
+    ]
+  },
+  "knowledge_bases": [
+    {
+      "name": "Lyzr AI Agents Documentation",
+      "rag_id": "696882c3f0744176a3bf04ae",
+      "rag_name": "lyzraiagentsdocumentationru1x",
+      "source_url": "https://www.lyzr.ai",
+      "crawl_job_id": "crawl_1532835624_63090376",
+      "used_by": "Lyzr Agent Matcher"
+    }
+  ],
+  "response_schemas_saved": [
+    "customer_intelligence_agent_response.json",
+    "pain_point_analyzer_agent_response.json",
+    "lyzr_agent_matcher_response.json",
+    "sales_content_generator_response.json",
+    "sales_package_orchestrator_response.json"
+  ],
+  "application_name": "Lyzr Sales Deck Generator",
+  "created_at": "2026-01-15T00:00:00Z",
+  "total_agents": 5
+}
